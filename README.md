@@ -2,6 +2,8 @@
 
 # Environmental Evidence and Policy AI Instructions
 
+> **This repository has been replaced.** Use the shorter, newer guides: [Analyse a policy question](https://kitmacleod.github.io/ai-guidance/guides/policy-question/) and [Assess an AI tool used in decisions](https://kitmacleod.github.io/ai-guidance/guides/assess-ai-tool/). This version stays here for reference and won't be updated.
+
 Reusable instructions and prompt templates for evidence-informed analysis of environmental policy and operational decision-making in the UK and Europe.
 
 **Current version:** v0.2.0
