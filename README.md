@@ -31,8 +31,6 @@ The instructions emphasise primary-source verification, environmental context, c
 | `generative-agentic-ai-review-prompt.md` | Custom prompt for reviewing generative and agentic AI in environmental decision-making |
 | `CHANGELOG.md` | Record of substantive changes between versions |
 
-Adjust the filenames above if different names are used in the repository.
-
 ## Key principles
 
 The instructions require the AI assistant to:

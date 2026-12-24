@@ -57,14 +57,3 @@ Where useful, add a compact evidence table separating:
 - main limitation.
 
 Describe the work accurately as a targeted rapid review. Do not imply that it is a systematic review or a complete map of the field.
-
-
-## For work with FDRI and UKCEH colleagues, fill the key fields as follows:
-
-Audience: senior environmental scientists, data-infrastructure leads and policy colleagues working across FDRI and UKCEH.
-
-Organisational context: development of trustworthy environmental data and evidence infrastructure, including research and monitoring data that can support AI-enabled discovery, synthesis, modelling and decision support.
-
-Decision purpose: identify practical priorities for environmental data infrastructure, evidence workflows, demonstrators, governance and evaluation.
-
-Target length or format: an executive synthesis of approximately 800 to 1,200 words, followed by a compact evidence table and an annotated source list. Keep the synthesis shorter if the conclusions can be supported without loss of important qualification.
