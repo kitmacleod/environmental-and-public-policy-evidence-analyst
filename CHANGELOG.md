@@ -14,6 +14,10 @@ The project follows Semantic Versioning. Versions below 1.0.0 are developmental 
 - Add worked examples or test cases covering water resources, biodiversity, land use and climate adaptation.
 - Consider separating the current material into core instructions, a research playbook and task-specific prompt templates.
 
+### Removed
+
+- Removed organisation-specific settings from the end of the review prompt, so that pasting the whole file no longer sets an audience.
+
 ## [0.2.0] - 2026-11-09
 
 ### Summary
